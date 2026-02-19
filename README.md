@@ -5,10 +5,14 @@ A collecting of instructions for Atlassian products.
 ## Check users Atlassian ID
 
 ### Jira
+
 1. Hover on the username of an Atlassian user. A menu should pop up. 
 2. Select `View profile`
-3. Now check ID from the URL `https://domain.atlassian.net/jira/people/xxxxyyyyzzzzwwww12345678`
-    * `xxxxyyyyzzzzwwww12345678` is the ID
+3. Now check ID from the URL
+  * Format 1: `https://domain.atlassian.net/jira/people/xxxxyyyyzzzzwwww12345678`
+    * ID: `xxxxyyyyzzzzwwww12345678`
+  * Format 2: `https://home.atlassian.com/o/12345678-0000-1111-2222-xxxxxxxxxx/people/123456:zzzzzzzz-1111-2222-3333-asdf12345678?cloudId=xxxxxxxx-1111-5555-asdf-123456781234`
+    * ID: `123456:zzzzzzzz-1111-2222-3333-asdf12345678?`
 
 ## How to assign tickets from one user to another
 
